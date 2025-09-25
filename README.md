@@ -283,5 +283,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Acknowledgments
 
 - [Flashbots](https://flashbots.net/) for the MEV-Share protocol
-- [Ethers.rs](https://github.com/gakonst/ethers-rs) for Ethereum integration
-- [Tokio](https://tokio.rs/) for async runtime
